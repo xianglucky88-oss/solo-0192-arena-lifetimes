@@ -1,0 +1,467 @@
+{
+  "name": "solo-0192-arena-lifetimes",
+  "project_shape": "library",
+  "modules": [
+    {
+      "id": "address",
+      "path": "arenalife/address.py",
+      "responsibility": "实现 `Placement` 对应的运算。",
+      "entries": [
+        "Placement"
+      ]
+    },
+    {
+      "id": "alignment",
+      "path": "arenalife/alignment.py",
+      "responsibility": "实现 `align` 对应的运算。",
+      "entries": [
+        "align"
+      ]
+    },
+    {
+      "id": "audit",
+      "path": "arenalife/audit.py",
+      "responsibility": "实现 `audit` 对应的运算。",
+      "entries": [
+        "audit"
+      ]
+    },
+    {
+      "id": "capacity",
+      "path": "arenalife/capacity.py",
+      "responsibility": "实现 `capacities` 对应的运算。",
+      "entries": [
+        "capacities"
+      ]
+    },
+    {
+      "id": "choose",
+      "path": "arenalife/choose.py",
+      "responsibility": "实现 `compare` 对应的运算。",
+      "entries": [
+        "compare"
+      ]
+    },
+    {
+      "id": "conflicts",
+      "path": "arenalife/conflicts.py",
+      "responsibility": "实现 `interfere`、`collision` 对应的运算。",
+      "entries": [
+        "interfere",
+        "collision"
+      ]
+    },
+    {
+      "id": "events",
+      "path": "arenalife/events.py",
+      "responsibility": "实现 `Access` 对应的运算。",
+      "entries": [
+        "Access"
+      ]
+    },
+    {
+      "id": "footprint",
+      "path": "arenalife/footprint.py",
+      "responsibility": "实现 `footprints` 对应的运算。",
+      "entries": [
+        "footprints"
+      ]
+    },
+    {
+      "id": "fragmentation",
+      "path": "arenalife/fragmentation.py",
+      "responsibility": "实现 `gaps` 对应的运算。",
+      "entries": [
+        "gaps"
+      ]
+    },
+    {
+      "id": "grouping",
+      "path": "arenalife/grouping.py",
+      "responsibility": "实现 `by_pool` 对应的运算。",
+      "entries": [
+        "by_pool"
+      ]
+    },
+    {
+      "id": "lifetime",
+      "path": "arenalife/lifetime.py",
+      "responsibility": "实现 `Lifetime` 对应的运算。",
+      "entries": [
+        "Lifetime"
+      ]
+    },
+    {
+      "id": "lower_bound",
+      "path": "arenalife/lower_bound.py",
+      "responsibility": "实现 `bounds` 对应的运算。",
+      "entries": [
+        "bounds"
+      ]
+    },
+    {
+      "id": "neighbors",
+      "path": "arenalife/neighbors.py",
+      "responsibility": "实现 `neighbors` 对应的运算。",
+      "entries": [
+        "neighbors"
+      ]
+    },
+    {
+      "id": "occupied",
+      "path": "arenalife/occupied.py",
+      "responsibility": "实现 `occupied` 对应的运算。",
+      "entries": [
+        "occupied"
+      ]
+    },
+    {
+      "id": "outcome",
+      "path": "arenalife/outcome.py",
+      "responsibility": "实现 `Plan` 对应的运算。",
+      "entries": [
+        "Plan"
+      ]
+    },
+    {
+      "id": "overlap",
+      "path": "arenalife/overlap.py",
+      "responsibility": "实现 `overlap` 对应的运算。",
+      "entries": [
+        "overlap"
+      ]
+    },
+    {
+      "id": "peak",
+      "path": "arenalife/peak.py",
+      "responsibility": "实现 `joint_peak` 对应的运算。",
+      "entries": [
+        "joint_peak"
+      ]
+    },
+    {
+      "id": "pick",
+      "path": "arenalife/pick.py",
+      "responsibility": "实现 `select` 对应的运算。",
+      "entries": [
+        "select"
+      ]
+    },
+    {
+      "id": "planner",
+      "path": "arenalife/planner.py",
+      "responsibility": "实现 `plan` 对应的运算。",
+      "entries": [
+        "plan"
+      ]
+    },
+    {
+      "id": "replay",
+      "path": "arenalife/replay.py",
+      "responsibility": "实现 `replay` 对应的运算。",
+      "entries": [
+        "replay"
+      ]
+    },
+    {
+      "id": "reshape",
+      "path": "arenalife/reshape.py",
+      "responsibility": "实现 `retime` 对应的运算。",
+      "entries": [
+        "retime"
+      ]
+    },
+    {
+      "id": "revision",
+      "path": "arenalife/revision.py",
+      "responsibility": "实现 `movement` 对应的运算。",
+      "entries": [
+        "movement"
+      ]
+    },
+    {
+      "id": "schedule",
+      "path": "arenalife/schedule.py",
+      "responsibility": "实现 `order` 对应的运算。",
+      "entries": [
+        "order"
+      ]
+    },
+    {
+      "id": "slack",
+      "path": "arenalife/slack.py",
+      "responsibility": "实现 `slack` 对应的运算。",
+      "entries": [
+        "slack"
+      ]
+    },
+    {
+      "id": "slots",
+      "path": "arenalife/slots.py",
+      "responsibility": "实现 `candidates` 对应的运算。",
+      "entries": [
+        "candidates"
+      ]
+    },
+    {
+      "id": "summary",
+      "path": "arenalife/summary.py",
+      "responsibility": "实现 `summary` 对应的运算。",
+      "entries": [
+        "summary"
+      ]
+    },
+    {
+      "id": "sweep",
+      "path": "arenalife/sweep.py",
+      "responsibility": "实现 `demand` 对应的运算。",
+      "entries": [
+        "demand"
+      ]
+    },
+    {
+      "id": "trace",
+      "path": "arenalife/trace.py",
+      "responsibility": "实现 `trace` 对应的运算。",
+      "entries": [
+        "trace"
+      ]
+    },
+    {
+      "id": "trial",
+      "path": "arenalife/trial.py",
+      "responsibility": "实现 `place` 对应的运算。",
+      "entries": [
+        "place"
+      ]
+    },
+    {
+      "id": "visibility",
+      "path": "arenalife/visibility.py",
+      "responsibility": "实现 `active` 对应的运算。",
+      "entries": [
+        "active"
+      ]
+    }
+  ],
+  "workflows": [
+    {
+      "id": "reuse",
+      "name": "相接的半开生命周期复用空间",
+      "entry": "arenalife.demo:reuse",
+      "success": "相接的半开生命周期复用空间",
+      "failure": "示例断言失败或未按合同报告边界情况",
+      "verification": "python3 -m arenalife.demo reuse",
+      "steps": [
+        "载入该工作流的固定样例",
+        "调用算法并核对输出及边界结果"
+      ],
+      "module_ids": [
+        "address",
+        "alignment",
+        "audit",
+        "capacity",
+        "conflicts",
+        "grouping",
+        "lifetime",
+        "lower_bound",
+        "neighbors",
+        "occupied",
+        "outcome",
+        "overlap",
+        "pick",
+        "planner",
+        "schedule",
+        "slots",
+        "sweep",
+        "trace",
+        "trial"
+      ]
+    },
+    {
+      "id": "alignment",
+      "name": "不同对齐和尺寸下分配最小可达偏移",
+      "entry": "arenalife.demo:alignment",
+      "success": "不同对齐和尺寸下分配最小可达偏移",
+      "failure": "示例断言失败或未按合同报告边界情况",
+      "verification": "python3 -m arenalife.demo alignment",
+      "steps": [
+        "载入该工作流的固定样例",
+        "调用算法并核对输出及边界结果"
+      ],
+      "module_ids": [
+        "address",
+        "alignment",
+        "capacity",
+        "conflicts",
+        "footprint",
+        "grouping",
+        "lifetime",
+        "lower_bound",
+        "neighbors",
+        "occupied",
+        "outcome",
+        "overlap",
+        "pick",
+        "planner",
+        "schedule",
+        "slots",
+        "sweep",
+        "trace",
+        "trial"
+      ]
+    },
+    {
+      "id": "budget",
+      "name": "失败时区分最低真实占用与碎片",
+      "entry": "arenalife.demo:budget",
+      "success": "失败时区分最低真实占用与碎片",
+      "failure": "示例断言失败或未按合同报告边界情况",
+      "verification": "python3 -m arenalife.demo budget",
+      "steps": [
+        "载入该工作流的固定样例",
+        "调用算法并核对输出及边界结果"
+      ],
+      "module_ids": [
+        "address",
+        "alignment",
+        "audit",
+        "capacity",
+        "conflicts",
+        "grouping",
+        "lifetime",
+        "lower_bound",
+        "neighbors",
+        "occupied",
+        "outcome",
+        "overlap",
+        "pick",
+        "planner",
+        "schedule",
+        "slots",
+        "sweep",
+        "trace",
+        "trial"
+      ]
+    },
+    {
+      "id": "replay",
+      "name": "用读取事件独立验证地址映射",
+      "entry": "arenalife.demo:replay",
+      "success": "用读取事件独立验证地址映射",
+      "failure": "示例断言失败或未按合同报告边界情况",
+      "verification": "python3 -m arenalife.demo replay",
+      "steps": [
+        "载入该工作流的固定样例",
+        "调用算法并核对输出及边界结果"
+      ],
+      "module_ids": [
+        "address",
+        "alignment",
+        "capacity",
+        "conflicts",
+        "events",
+        "grouping",
+        "lifetime",
+        "lower_bound",
+        "neighbors",
+        "occupied",
+        "outcome",
+        "overlap",
+        "pick",
+        "planner",
+        "replay",
+        "schedule",
+        "slots",
+        "sweep",
+        "trace",
+        "trial"
+      ]
+    },
+    {
+      "id": "compare",
+      "name": "策略对照同时核对峰值和计算行程",
+      "entry": "arenalife.demo:compare",
+      "success": "策略对照同时核对峰值和计算行程",
+      "failure": "示例断言失败或未按合同报告边界情况",
+      "verification": "python3 -m arenalife.demo compare",
+      "steps": [
+        "载入该工作流的固定样例",
+        "调用算法并核对输出及边界结果"
+      ],
+      "module_ids": [
+        "address",
+        "alignment",
+        "audit",
+        "capacity",
+        "choose",
+        "conflicts",
+        "footprint",
+        "grouping",
+        "lifetime",
+        "lower_bound",
+        "neighbors",
+        "occupied",
+        "outcome",
+        "overlap",
+        "pick",
+        "planner",
+        "reshape",
+        "revision",
+        "schedule",
+        "slots",
+        "sweep",
+        "trace",
+        "trial"
+      ]
+    },
+    {
+      "id": "groups",
+      "name": "隔离不同内存池并比较全局占用",
+      "entry": "arenalife.demo:groups",
+      "success": "隔离不同内存池并比较全局占用",
+      "failure": "示例断言失败或未按合同报告边界情况",
+      "verification": "python3 -m arenalife.demo groups",
+      "steps": [
+        "载入该工作流的固定样例",
+        "调用算法并核对输出及边界结果"
+      ],
+      "module_ids": [
+        "address",
+        "alignment",
+        "capacity",
+        "conflicts",
+        "footprint",
+        "fragmentation",
+        "grouping",
+        "lifetime",
+        "lower_bound",
+        "neighbors",
+        "occupied",
+        "outcome",
+        "overlap",
+        "peak",
+        "pick",
+        "planner",
+        "schedule",
+        "slack",
+        "slots",
+        "summary",
+        "sweep",
+        "trace",
+        "trial",
+        "visibility"
+      ]
+    }
+  ],
+  "complexity": {
+    "mechanisms": [
+      "相接的半开生命周期复用空间",
+      "不同对齐和尺寸下分配最小可达偏移",
+      "失败时区分最低真实占用与碎片",
+      "用读取事件独立验证地址映射",
+      "策略对照同时核对峰值和计算行程",
+      "隔离不同内存池并比较全局占用"
+    ]
+  }
+}
