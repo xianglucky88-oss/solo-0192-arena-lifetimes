@@ -11,6 +11,9 @@ from .revision import movement
 from .reshape import retime
 from .fragmentation import gaps
 
+from .exact_layout import exact_layout, ExactLayout
+from .capacity_search import minimum_capacity, CapacityRange
+
 __all__ = [
     'Lifetime',
     'plan',
@@ -22,4 +25,8 @@ __all__ = [
     'movement',
     'retime',
     'gaps',
+    'exact_layout',
+    'ExactLayout',
+    'minimum_capacity',
+    'CapacityRange',
 ]

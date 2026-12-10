@@ -1,3 +1,9 @@
+from .advanced_demo import (
+    preserve_pinned,
+    relocate_weighted,
+    prove_capacity,
+    bound_layout_search,
+)
 from .audit import audit
 from .choose import compare as strategies
 from .events import Access
@@ -52,6 +58,11 @@ def groups():
 
 
 WORKFLOWS = {
+    'preserve_pinned': preserve_pinned,
+    'relocate_weighted': relocate_weighted,
+    'prove_capacity': prove_capacity,
+    'bound_layout_search': bound_layout_search,
+
     'reuse': reuse,
     'alignment': alignment,
     'budget': budget,

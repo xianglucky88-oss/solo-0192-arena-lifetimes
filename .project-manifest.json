@@ -242,6 +242,34 @@
       "entries": [
         "active"
       ]
+    },
+    {
+      "id": "capacity_search",
+      "path": "arenalife/capacity_search.py",
+      "responsibility": "探测容量并保留上下界",
+      "entries": [
+        "CapacityRange",
+        "minimum_capacity"
+      ]
+    },
+    {
+      "id": "domains",
+      "path": "arenalife/domains.py",
+      "responsibility": "枚举满足固定地址和对齐契约的偏移",
+      "entries": [
+        "address_domain",
+        "domain_size",
+        "ordered_addresses"
+      ]
+    },
+    {
+      "id": "exact_layout",
+      "path": "arenalife/exact_layout.py",
+      "responsibility": "在冲突图上精确搜索地址及搬迁代价",
+      "entries": [
+        "ExactLayout",
+        "exact_layout"
+      ]
     }
   ],
   "workflows": [
@@ -263,11 +291,9 @@
         "capacity",
         "conflicts",
         "grouping",
-        "lifetime",
         "lower_bound",
         "neighbors",
         "occupied",
-        "outcome",
         "overlap",
         "pick",
         "planner",
@@ -296,11 +322,9 @@
         "conflicts",
         "footprint",
         "grouping",
-        "lifetime",
         "lower_bound",
         "neighbors",
         "occupied",
-        "outcome",
         "overlap",
         "pick",
         "planner",
@@ -329,11 +353,9 @@
         "capacity",
         "conflicts",
         "grouping",
-        "lifetime",
         "lower_bound",
         "neighbors",
         "occupied",
-        "outcome",
         "overlap",
         "pick",
         "planner",
@@ -362,7 +384,6 @@
         "conflicts",
         "events",
         "grouping",
-        "lifetime",
         "lower_bound",
         "neighbors",
         "occupied",
@@ -402,7 +423,6 @@
         "lower_bound",
         "neighbors",
         "occupied",
-        "outcome",
         "overlap",
         "pick",
         "planner",
@@ -452,6 +472,117 @@
         "trial",
         "visibility"
       ]
+    },
+    {
+      "id": "preserve_pinned",
+      "name": "布局尽量复用并保持固定地址",
+      "entry": "arenalife.advanced_demo:preserve_pinned",
+      "success": "布局尽量复用并保持固定地址",
+      "failure": "固定缓冲区的部分重叠会造成同时活跃张量互相覆盖",
+      "verification": "python3 -m arenalife.demo preserve_pinned",
+      "steps": [
+        "验证固定域",
+        "搜索相容偏移",
+        "审计布局"
+      ],
+      "module_ids": [
+        "address",
+        "alignment",
+        "audit",
+        "capacity",
+        "conflicts",
+        "domains",
+        "exact_layout",
+        "grouping",
+        "lifetime",
+        "lower_bound",
+        "overlap",
+        "sweep",
+        "trace"
+      ]
+    },
+    {
+      "id": "relocate_weighted",
+      "name": "按搬迁权重优化已有偏移",
+      "entry": "arenalife.advanced_demo:relocate_weighted",
+      "success": "按搬迁权重优化已有偏移",
+      "failure": "局部搬迁最少时全局张量移动代价仍可能更高",
+      "verification": "python3 -m arenalife.demo relocate_weighted",
+      "steps": [
+        "计算增量成本",
+        "评估替代域",
+        "比较最优代价"
+      ],
+      "module_ids": [
+        "address",
+        "alignment",
+        "audit",
+        "capacity",
+        "conflicts",
+        "domains",
+        "exact_layout",
+        "grouping",
+        "lifetime",
+        "lower_bound",
+        "overlap",
+        "sweep",
+        "trace"
+      ]
+    },
+    {
+      "id": "prove_capacity",
+      "name": "证明最小可行容量",
+      "entry": "arenalife.advanced_demo:prove_capacity",
+      "success": "证明最小可行容量",
+      "failure": "容量单调性依赖候选地址和固定约束保持一致",
+      "verification": "python3 -m arenalife.demo prove_capacity",
+      "steps": [
+        "检查下界",
+        "二分试探",
+        "验证最小值"
+      ],
+      "module_ids": [
+        "address",
+        "alignment",
+        "audit",
+        "capacity",
+        "capacity_search",
+        "conflicts",
+        "domains",
+        "exact_layout",
+        "grouping",
+        "lifetime",
+        "lower_bound",
+        "overlap",
+        "sweep",
+        "trace"
+      ]
+    },
+    {
+      "id": "bound_layout_search",
+      "name": "节点预算保留可审计容量区间",
+      "entry": "arenalife.advanced_demo:bound_layout_search",
+      "success": "节点预算保留可审计容量区间",
+      "failure": "达到预算不能把尚未搜索的地址分支当作不可行",
+      "verification": "python3 -m arenalife.demo bound_layout_search",
+      "steps": [
+        "启动搜索",
+        "节点不足",
+        "保留上下界"
+      ],
+      "module_ids": [
+        "address",
+        "audit",
+        "capacity",
+        "conflicts",
+        "exact_layout",
+        "grouping",
+        "lifetime",
+        "lower_bound",
+        "overlap",
+        "sweep",
+        "trace"
+      ]
     }
   ],
   "complexity": {
@@ -461,7 +592,11 @@
       "失败时区分最低真实占用与碎片",
       "用读取事件独立验证地址映射",
       "策略对照同时核对峰值和计算行程",
-      "隔离不同内存池并比较全局占用"
+      "隔离不同内存池并比较全局占用",
+      "布局尽量复用并保持固定地址",
+      "按搬迁权重优化已有偏移",
+      "证明最小可行容量",
+      "节点预算保留可审计容量区间"
     ]
   }
 }

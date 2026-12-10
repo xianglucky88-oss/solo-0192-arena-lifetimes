@@ -31,6 +31,22 @@
     {
       "workflow_id": "groups",
       "command": "python3 -m arenalife.demo groups"
+    },
+    {
+      "workflow_id": "preserve_pinned",
+      "command": "python3 -m arenalife.demo preserve_pinned"
+    },
+    {
+      "workflow_id": "relocate_weighted",
+      "command": "python3 -m arenalife.demo relocate_weighted"
+    },
+    {
+      "workflow_id": "prove_capacity",
+      "command": "python3 -m arenalife.demo prove_capacity"
+    },
+    {
+      "workflow_id": "bound_layout_search",
+      "command": "python3 -m arenalife.demo bound_layout_search"
     }
   ]
 }

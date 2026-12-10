@@ -36,3 +36,22 @@
 | `arenalife/trace.py` | 实现 `trace` 对应的运算。 |
 | `arenalife/trial.py` | 实现 `place` 对应的运算。 |
 | `arenalife/visibility.py` | 实现 `active` 对应的运算。 |
+
+## 精确对齐内存布局
+
+按固定的执行轨迹限制地址域和冲突边，支持固定地址、带权搬迁、容量二分及节点预算。
+
+精确搜索的最坏复杂度为指数级，节点上限可能留下尚未判定的容量区间。
+
+| 已验证工作流 | 行为 |
+| --- | --- |
+| `python3 -m arenalife.demo preserve_pinned` | 布局尽量复用并保持固定地址 |
+| `python3 -m arenalife.demo relocate_weighted` | 按搬迁权重优化已有偏移 |
+| `python3 -m arenalife.demo prove_capacity` | 证明最小可行容量 |
+| `python3 -m arenalife.demo bound_layout_search` | 节点预算保留可审计容量区间 |
+
+| 模块 | 职责 |
+| --- | --- |
+| `arenalife/domains.py` | 枚举满足固定地址和对齐契约的偏移 |
+| `arenalife/exact_layout.py` | 在冲突图上精确搜索地址及搬迁代价 |
+| `arenalife/capacity_search.py` | 探测容量并保留上下界 |
